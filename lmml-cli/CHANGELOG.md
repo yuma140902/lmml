@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.14](https://github.com/yuma140902/lmml/compare/lmml-cli-v0.6.13...lmml-cli-v0.6.14) - 2026-12-08
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.6.13](https://github.com/yuma140902/lmml/compare/lmml-cli-v0.6.12...lmml-cli-v0.6.13) - 2026-11-21
 
 ### Other
